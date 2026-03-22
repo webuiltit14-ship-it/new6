@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd cab-bill-creator-main && npm install",
+  "buildCommand": "cd cab-bill-creator-main && npm run build",
+  "outputDirectory": "cab-bill-creator-main/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
